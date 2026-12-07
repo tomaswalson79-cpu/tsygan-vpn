@@ -126,9 +126,9 @@ details p{color:#c0c0c8;line-height:1.6;margin:10px 0 0}
 </div></div>
 <div class="card" id="inactiveCard">
 <div class="small-title" style="font-size:18px">Доступ не активирован</div>
-<p class="muted" style="font-size:12px;line-height:1.6;margin:9px 0 16px">Безлимитные серверы и высокая скорость в приложении Happ.</p>
-<button class="primary" id="buyFromHome">Купить подписку →</button>
-<button class="gold-btn" id="trialButton">🎁 Попробовать 3 дня за 0 ₽</button>
+<p class="muted" style="font-size:12px;line-height:1.6;margin:9px 0 14px">Безлимитные серверы и высокая скорость в приложении Happ.</p>
+<button class="primary" id="trialButton">🎁 Попробовать 3 дня бесплатно</button>
+<button class="secondary" id="buyFromHome" style="width:100%;margin-top:10px">Выбрать платный тариф →</button>
 </div>
 <div class="card" id="activeCard" style="display:none">
 <div class="small-title" style="font-size:18px">Ваш защищённый доступ</div>
@@ -143,15 +143,12 @@ details p{color:#c0c0c8;line-height:1.6;margin:10px 0 0}
 <div class="two"><button class="primary" id="addHapp">↗ Добавить в Happ</button><button class="secondary" id="copyKey">Скопировать ключ</button></div>
 </div>
 <div class="card" id="serversCard">
-<div class="server-head"><div class="small-title">🌍 Выберите локацию</div><button class="refresh-btn" id="pingButton">↻ Проверить пинг</button></div>
-<p class="subtle" style="margin:7px 0 10px">Выберите сервер для подключения в Happ</p>
+<div class="server-head"><div class="small-title">🌍 Доступный сервер</div></div>
+<p class="subtle" style="margin:7px 0 10px">Сейчас доступна одна локация</p>
 <div id="serverList">
-<div class="server-row selected" data-server="nl"><span class="server-flag">🇳🇱</span><span class="server-info"><span class="server-name">Нидерланды</span><span class="server-sub">Amsterdam</span></span><span class="ping" id="ping-nl">—</span></div>
-<div class="server-row" data-server="de"><span class="server-flag">🇩🇪</span><span class="server-info"><span class="server-name">Германия</span><span class="server-sub">Frankfurt</span></span><span class="ping" id="ping-de">—</span></div>
-<div class="server-row" data-server="fi"><span class="server-flag">🇫🇮</span><span class="server-info"><span class="server-name">Финляндия</span><span class="server-sub">Helsinki</span></span><span class="ping" id="ping-fi">—</span></div>
-<div class="server-row" data-server="us"><span class="server-flag">🇺🇸</span><span class="server-info"><span class="server-name">США</span><span class="server-sub">New York</span></span><span class="ping" id="ping-us">—</span></div>
+<div class="server-row selected" data-server="de"><span class="server-flag">🇩🇪</span><span class="server-info"><span class="server-name">Германия</span><span class="server-sub">Frankfurt</span></span><span class="ping">ONLINE</span></div>
 </div>
-<p class="subtle" id="pingNote" style="margin:10px 0 0">Пинг будет отображён после подключения серверного мониторинга.</p>
+<p class="subtle" id="pingNote" style="margin:10px 0 0">Серверная локация: Германия · Frankfurt</p>
 </div>
 <div class="card">
 <div class="small-title">Как подключиться?</div>
@@ -179,16 +176,15 @@ details p{color:#c0c0c8;line-height:1.6;margin:10px 0 0}
 </div>
 <div class="section-title">Способ оплаты</div>
 <div id="payments">
-<label class="pay-option chosen"><input type="radio" name="payment" value="rub" checked><span>🏦</span><span>СБП / Карта РФ</span></label>
-<label class="pay-option"><input type="radio" name="payment" value="usdt"><span>₿</span><span>CryptoBot</span></label>
-<label class="pay-option"><input type="radio" name="payment" value="stars"><span>⭐</span><span>Telegram Stars</span></label>
+<label class="pay-option chosen"><input type="radio" name="payment" value="crypto" checked><span>₮</span><span>Crypto Pay · USDT</span></label>
+<label class="pay-option"><input type="radio" name="payment" value="stars"><span>⭐</span><span>Telegram Stars · XTR</span></label>
 </div>
 <div class="card" style="margin-top:15px">
 <div class="copyrow"><span class="muted">Выбранный тариф</span><strong id="summaryPlan">1 месяц</strong></div>
 <div class="copyrow"><span class="muted">Устройств</span><strong id="summaryDevices">3</strong></div>
 <div class="copyrow"><span class="muted">К оплате</span><strong id="summaryPrice" class="gold-text" style="font-size:23px">249 ₽</strong></div>
-<button class="primary" id="payButton" style="margin-top:16px">Оплатить 249 ₽</button>
-<p class="subtle" style="text-align:center;margin:10px 0 0">После выбора тарифа откроется бот для оформления подписки.</p>
+<button class="primary" id="payButton" style="margin-top:16px">Перейти к оплате →</button>
+<p class="subtle" style="text-align:center;margin:10px 0 0">Оплата выбранного тарифа через Crypto Pay или Telegram Stars.</p>
 </div>
 </section>
 
@@ -201,11 +197,9 @@ details p{color:#c0c0c8;line-height:1.6;margin:10px 0 0}
 </div>
 <div class="card">
 <div class="small-title">🎁 Пригласи друга</div>
-<p class="muted" style="font-size:12px;line-height:1.6">Поделись ссылкой с другом. За 3 приглашённых друга — бесплатный месяц подписки.</p>
+<p class="muted" style="font-size:12px;line-height:1.6">Пригласи 10 новых пользователей по своей ссылке и получи 1 месяц VPN бесплатно.</p>
 <div class="key" id="refLink">https://t.me/tsygan_vpn_bot</div>
-<div class="ref-stats"><strong id="inviteCount">Приглашено друзей: 0 из 3</strong><span class="gold-text" id="invitePercent">0%</span></div>
-<div class="progress-track"><div class="progress-fill" id="inviteProgress"></div></div>
-<div class="subtle" id="inviteHint">Ещё 3 друга до бесплатного месяца</div>
+<div class="subtle" id="inviteHint">За каждые 10 приглашённых друзей начисляется 1 месяц. Проверить прогресс можно командой /referrals в боте.</div>
 <button class="primary" id="shareRef" style="margin-top:14px">Поделиться ссылкой</button>
 </div>
 <div class="section-title">Частые вопросы</div>
@@ -233,18 +227,16 @@ const $=id=>document.getElementById(id);
 const tg=window.Telegram?.WebApp;
 try{tg?.ready();tg?.expand();tg?.setHeaderColor('#000000');tg?.setBackgroundColor('#000000')}catch(e){}
 const servers={
- nl:{name:'Нидерланды',flag:'🇳🇱',code:'NL'},
- de:{name:'Германия',flag:'🇩🇪',code:'DE'},
- fi:{name:'Финляндия',flag:'🇫🇮',code:'FI'},
- us:{name:'США',flag:'🇺🇸',code:'US'}
+ de:{name:'Германия',flag:'🇩🇪',code:'DE'}
 };
-let active=false,devices=3,months=1,currency='rub',selectedServer='nl',subscriptionEnd=null,inviteCount=0;
+let active=false,devices=3,months=1,currency='crypto',selectedServer='de',subscriptionEnd=null,inviteCount=0;
 const base={1:249,3:657,6:1134,12:1908};
+ let subscriptionUrl=null;
 const names={1:'1 месяц',3:'3 месяца',6:'6 месяцев',12:'12 месяцев'};
 const fmt=n=>n.toLocaleString('ru-RU');
 const storageKey='cyganvpn_subscription_v1_'+(tg?.initDataUnsafe?.user?.id||'guest');
 const loadSubscription=()=>{try{return JSON.parse(localStorage.getItem(storageKey)||'null')}catch(e){return null}};
-const saveSubscription=()=>{try{localStorage.setItem(storageKey,JSON.stringify({active,expiresAt:subscriptionEnd,server:selectedServer,devices,updatedAt:Date.now()}))}catch(e){}};
+const saveSubscription=()=>{try{localStorage.setItem(storageKey,JSON.stringify({active,expiresAt:subscriptionEnd,subscriptionUrl,server:selectedServer,devices,updatedAt:Date.now()}))}catch(e){}};
 function haptic(kind='light'){
  try{if(kind==='success')tg?.HapticFeedback?.notificationOccurred('success');else if(kind==='error')tg?.HapticFeedback?.notificationOccurred('error');else tg?.HapticFeedback?.impactOccurred(kind)}catch(e){}
 }
@@ -252,6 +244,11 @@ function toast(s){$('toast').textContent=s;$('toast').style.display='block';clea
 function page(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===p));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.page===p));haptic('soft')}
 document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>page(b.dataset.page)));
 $('buyFromHome').onclick=()=>{haptic();page('tariffs')};
+ $('trialButton').onclick=()=>{
+  haptic('medium');
+  const url='https://t.me/tsygan_vpn_bot?start=trial';
+  if(tg?.openTelegramLink)tg.openTelegramLink(url);else window.open(url,'_blank','noopener');
+ };
 
 function setActive(v,end=null){
  active=Boolean(v);
@@ -279,35 +276,21 @@ function updateCountdown(){
 setInterval(updateCountdown,1000);
 
 function updateServerKey(){
- const srv=servers[selectedServer];
+ const srv=servers.de;
  $('activeLocation').textContent=srv.code;
  $('serverProtocol').textContent=srv.name+' • Сервер выбран';
- $('vpnKey').textContent='Персональный ключ появится после подтверждения доступа.';
+ $('vpnKey').textContent=subscriptionUrl||'Персональный ключ появится после подтверждения доступа.';
 }
 function selectServer(id){
  selectedServer=id;
  document.querySelectorAll('.server-row').forEach(row=>row.classList.toggle('selected',row.dataset.server===id));
  updateServerKey();saveSubscription();haptic('selection');
- toast('Выбрана локация: '+servers[id].name);
+ toast('Доступная локация: Германия');
 }
 document.querySelectorAll('.server-row').forEach(row=>row.addEventListener('click',()=>selectServer(row.dataset.server)));
-$('pingButton').onclick=()=>{
- haptic('medium');
- $('pingNote').textContent='Проверка пинга станет доступна после подключения мониторинга серверов.';
- Object.keys(servers).forEach(id=>{$('ping-'+id).textContent='—';});
- toast('Мониторинг серверов пока не подключён');
-};
-$('trialButton').onclick=()=>{
- haptic('medium');
- const url='https://t.me/tsygan_vpn_bot?start=trial';
- if(tg?.openTelegramLink)tg.openTelegramLink(url);else location.href=url;
-};
+// Доступ оформляется только после выбора платного тарифа.
 
-function displayAmount(rubles){
- if(currency==='usdt')return (rubles/100).toFixed(1)+' USDT';
- if(currency==='stars')return (Math.ceil(rubles/10)*5)+' ⭐';
- return fmt(rubles)+' ₽';
-}
+function displayAmount(rubles){return fmt(rubles)+' ₽';}
 function total(){return base[months]+(devices-3)*50*months}
 function renderPrices(){
  $('deviceCount').textContent=devices;$('summaryDevices').textContent=devices;
@@ -318,40 +301,55 @@ function renderPrices(){
  const sub=p.querySelector('[data-monthly]');
  if(sub)sub.textContent=displayAmount(rubles/m).replace(/\.0(?= USDT)/,'')+'/мес';
  });
- $('summaryPlan').textContent=names[months];$('summaryPrice').textContent=displayAmount(total());$('payButton').textContent='Оплатить '+displayAmount(total());
+ $('summaryPlan').textContent=names[months];$('summaryPrice').textContent=displayAmount(total());$('payButton').textContent='Перейти к оплате →';
  $('deviceLimit').textContent='До '+devices;
 }
 $('minus').onclick=()=>{haptic();if(devices<=3){$('deviceHint').textContent='Минимальное количество устройств — 3';toast('Минимум 3 устройства');haptic('error');return}devices--;$('deviceHint').textContent='';renderPrices()};
 $('plus').onclick=()=>{haptic();if(devices>=10){toast('Максимум 10 устройств');haptic('error');return}devices++;$('deviceHint').textContent='';renderPrices()};
 document.querySelectorAll('.plan').forEach(p=>p.addEventListener('click',()=>{haptic('selection');months=Number(p.dataset.months);renderPrices()}));
-document.querySelectorAll('input[name="payment"]').forEach(r=>r.addEventListener('change',()=>{haptic('selection');currency=r.value;document.querySelectorAll('.pay-option').forEach(x=>x.classList.toggle('chosen',x.querySelector('input').checked));renderPrices()}));
-$('payButton').onclick=()=>{haptic('medium');const method=document.querySelector('input[name="payment"]:checked').value;const payload='payment_'+months+'_'+devices+'_'+method;const url='https://t.me/tsygan_vpn_bot?start='+encodeURIComponent(payload);if(tg?.openTelegramLink)tg.openTelegramLink(url);else location.href=url};
+document.querySelectorAll('input[name="payment"]').forEach(r=>r.addEventListener('change',()=>{
+ haptic('selection');currency=r.value;
+ document.querySelectorAll('.pay-option').forEach(x=>x.classList.toggle('chosen',x.querySelector('input').checked));
+ renderPrices();
+}));
+$('payButton').onclick=()=>{
+ haptic('medium');
+ const method=document.querySelector('input[name="payment"]:checked')?.value||'crypto';
+ const payload='pay_'+method+'_'+months+'_'+devices;
+ const url='https://t.me/tsygan_vpn_bot?start='+encodeURIComponent(payload);
+ if(tg?.openTelegramLink)tg.openTelegramLink(url);else window.open(url,'_blank','noopener');
+};
 
-async function copy(s){try{await navigator.clipboard.writeText(s);toast('Скопировано');haptic('success')}catch(e){toast('Не удалось скопировать');haptic('error')}}
-$('copyKey').onclick=()=>{haptic();toast('Персональный ключ ещё не получен')};
-$('addHapp').onclick=()=>{haptic('medium');if(!active){toast('Сначала оформите подписку');return}toast('Персональный ключ будет выдан после подтверждения доступа')};
+async function copy(s){
+ if(!s){toast('Ключ ещё не получен');haptic('error');return}
+ try{
+  if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(s)}
+  else{
+   const area=document.createElement('textarea');area.value=s;area.style.position='fixed';area.style.opacity='0';
+   document.body.appendChild(area);area.select();const ok=document.execCommand('copy');area.remove();if(!ok)throw new Error('copy failed');
+  }
+  toast('Ссылка подписки скопирована');haptic('success');
+ }catch(e){toast('Не удалось скопировать');haptic('error')}
+}
+$('copyKey').onclick=()=>{haptic();copy(subscriptionUrl)};
+$('addHapp').onclick=()=>{
+ haptic('medium');
+ if(!subscriptionUrl){toast('Ссылка подписки ещё не получена');return}
+ window.location.href='happ://add/'+encodeURIComponent(subscriptionUrl);
+};
 $('copyId').onclick=()=>{const id=$('userId').textContent;if(id==='Не определён')toast('Telegram ID недоступен');else copy(id)};
 
-function renderInvites(){
- const count=Math.min(3,inviteCount),percent=count/3*100;
- $('inviteCount').textContent='Приглашено друзей: '+count+' из 3';
- $('invitePercent').textContent=percent+'%';
- $('inviteProgress').style.width=percent+'%';
- $('inviteHint').textContent=count>=3?'Цель достигнута! Бесплатный месяц будет начислен после подтверждения приглашений.':'Ещё '+(3-count)+' '+(3-count===1?'друг':'друга')+' до бесплатного месяца';
-}
 const telegramUser=tg?.initDataUnsafe?.user;
-let referralCode;
-try{referralCode=localStorage.getItem('cyganvpn_ref_code')}catch(e){}
-if(telegramUser?.id){referralCode=String(telegramUser.id)}
-if(!referralCode){referralCode=String(Math.floor(100000+Math.random()*900000));try{localStorage.setItem('cyganvpn_ref_code',referralCode)}catch(e){}}
-const referralLink='https://t.me/tsygan_vpn_bot?start=ref_'+referralCode;
+const referralCode=telegramUser?.id?String(telegramUser.id):null;
+const referralLink=referralCode?'https://t.me/tsygan_vpn_bot?start=ref_'+referralCode:'Открой приложение через Telegram, чтобы получить персональную ссылку';
 $('refLink').textContent=referralLink;
 $('shareRef').onclick=()=>{
  haptic('medium');
+ if(!referralCode){toast('Открой Mini App через Telegram');return}
  const shareUrl='https://t.me/share/url?url='+encodeURIComponent(referralLink)+'&text='+encodeURIComponent('Попробуй Цыган VPN!');
  if(tg?.openTelegramLink)tg.openTelegramLink(shareUrl);else window.open(shareUrl,'_blank','noopener');
 };
-$('support').onclick=()=>{haptic();const url='https://t.me/tsygan_vpn_bot';if(tg?.openTelegramLink)tg.openTelegramLink(url);else window.open(url,'_blank','noopener')};
+$('support').onclick=()=>{haptic();const url='https://t.me/tsygan_support_bot';if(tg?.openTelegramLink)tg.openTelegramLink(url);else window.open(url,'_blank','noopener')};
 
 if(telegramUser){
  $('userName').textContent=[telegramUser.first_name,telegramUser.last_name].filter(Boolean).join(' ')||'Пользователь';
@@ -362,24 +360,43 @@ if(telegramUser){
 }
 // Backend должен вызывать этот метод только после серверной проверки оплаты/выдачи доступа.
 window.CyganVPN=window.CyganVPN||{};
-window.CyganVPN.applyVerifiedSubscription=({expiresAt,server='nl',devices:deviceCount=3}={})=>{
+window.CyganVPN.applyVerifiedSubscription=({expiresAt,server='de',devices:deviceCount=3}={})=>{
  const expiry=Number(expiresAt);
- if(!Number.isFinite(expiry)||expiry<=Date.now()||!servers[server])return false;
- selectedServer=server;devices=Math.min(10,Math.max(3,Number(deviceCount)||3));
+ if(!Number.isFinite(expiry)||expiry<=Date.now())return false;
+ selectedServer='de';devices=Math.min(10,Math.max(3,Number(deviceCount)||3));
  document.querySelectorAll('.server-row').forEach(row=>row.classList.toggle('selected',row.dataset.server===selectedServer));
  renderPrices();setActive(true,expiry);return true;
 };
 const saved=loadSubscription();
 if(saved){
- selectedServer=servers[saved.server]?saved.server:'nl';
+ selectedServer='de';
  devices=Math.min(10,Math.max(3,Number(saved.devices)||3));
  subscriptionEnd=Number(saved.expiresAt)||null;
+ subscriptionUrl=saved.subscriptionUrl||null;
  active=Boolean(saved.active&&subscriptionEnd&&subscriptionEnd>Date.now());
  if(!active)subscriptionEnd=null;
  document.querySelectorAll('.server-row').forEach(row=>row.classList.toggle('selected',row.dataset.server===selectedServer));
 }
 
-renderPrices();renderInvites();setActive(active,subscriptionEnd);updateServerKey();
+// Параметры персональной ссылки из бота имеют приоритет над сохранённым состоянием.
+function parseExpiry(value){
+ if(!value)return null;
+ let n=Number(value);
+ if(Number.isFinite(n)&&n>0){if(n<100000000000)n*=1000;return n}
+ const parsed=Date.parse(value);
+ return Number.isFinite(parsed)?parsed:null;
+}
+const params=new URLSearchParams(window.location.search);
+const incomingSub=params.get('sub');
+const incomingExp=parseExpiry(params.get('exp'));
+const incomingDev=params.get('dev');
+if(incomingSub&&incomingExp&&incomingExp>Date.now()){
+ subscriptionUrl=incomingSub;subscriptionEnd=incomingExp;active=true;
+ const deviceValue=Number(incomingDev);
+ if(incomingDev&&Number.isFinite(deviceValue)&&deviceValue>0)devices=Math.min(10,Math.max(3,Math.floor(deviceValue)));
+ document.querySelectorAll('.server-row').forEach(row=>row.classList.toggle('selected',row.dataset.server===selectedServer));
+}
+renderPrices();setActive(active,subscriptionEnd);updateServerKey();
 })();
 </script>
 </body>
